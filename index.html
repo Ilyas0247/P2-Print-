@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102747">
+  <title>P2 Print Putra Printing | Percetakan Cirebon</title>
+  <meta name="description" content="P2 Print Putra Printing melayani kebutuhan percetakan seperti banner, ID card, nota, undangan, merchandise, dan produk custom di Cirebon.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="P2 Print Putra Printing | Percetakan Cirebon">
+  <meta property="og:description" content="Solusi cetak berkualitas untuk kebutuhan Anda. Konsultasikan kebutuhan cetak bersama P2 Print Putra Printing di Cirebon.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" type="image/jpeg" href="assets/logo-p2-printing.png.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #102747;
+      --navy-deep: #0a1c35;
+      --blue: #2874d0;
+      --blue-bright: #4a9cff;
+      --blue-soft: #eaf3ff;
+      --blue-pale: #f5f9ff;
+      --ink: #192b43;
+      --muted: #64748b;
+      --line: #e5ebf2;
+      --white: #fff;
+      --green: #1caa67;
+      --radius: 22px;
+      --shadow: 0 18px 55px rgba(16, 39, 71, .09);
+      --font-body: "DM Sans", sans-serif;
+      --font-heading: "Manrope", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font: 16px/1.65 var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #78b9ff; outline-offset: 4px; }
+    .container { width: min(1120px, calc(100% - 44px)); margin-inline: auto; }
+    .section { padding: 104px 0; }
+    .section--soft { background: var(--blue-pale); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: var(--blue); font-size: .75rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    .eyebrow::before { width: 23px; height: 2px; content: ""; background: currentColor; }
+    .section-heading { max-width: 660px; margin-bottom: 42px; }
+    .section-heading h2 {
+      margin: 13px 0 12px; color: var(--navy);
+      font: 800 clamp(2rem, 4vw, 2.85rem)/1.16 var(--font-heading);
+      letter-spacing: -.045em;
+    }
+    .section-heading p { max-width: 590px; margin: 0; color: var(--muted); }
+    .section-heading--center { margin-inline: auto; text-align: center; }
+    .section-heading--center .eyebrow { justify-content: center; }
+    .section-heading--center p { margin-inline: auto; }
+
+    .button {
+      display: inline-flex; min-height: 51px; align-items: center; justify-content: center;
+      gap: 10px; padding: 0 21px; border: 1px solid transparent; border-radius: 12px;
+      background: var(--blue); color: var(--white); font-weight: 700; font-size: .92rem;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+      cursor: pointer;
+    }
+    .button:hover { transform: translateY(-2px); background: #1e65bd; box-shadow: 0 10px 24px rgba(40,116,208,.22); }
+    .button--light { background: var(--white); color: var(--navy); box-shadow: 0 8px 25px rgba(7,25,48,.12); }
+    .button--light:hover { background: #f2f7ff; color: var(--navy); }
+    .button--outline { border-color: #cbd9e8; background: transparent; color: var(--navy); }
+    .button--outline:hover { border-color: var(--blue); background: var(--blue-soft); box-shadow: none; }
+    .button--small { min-height: 42px; padding: 0 15px; font-size: .84rem; }
+    .button svg, .text-link svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+    /* Navbar */
+    .site-header {
+      position: sticky; z-index: 20; top: 0; border-bottom: 1px solid rgba(229,235,242,.85);
+      background: rgba(255,255,255,.94); backdrop-filter: blur(16px);
+    }
+    .nav-wrap { display: flex; min-height: 78px; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; min-width: 0; align-items: center; gap: 11px; }
+    .brand-logo {
+      width: 48px; height: 48px; flex: 0 0 auto; padding: 4px;
+      border: 1px solid #eef2f6; border-radius: 13px; background: var(--white);
+      object-fit: contain;
+    }
+    .brand-copy { display: grid; line-height: 1.25; }
+    .brand-copy strong { color: var(--navy); font: 800 .98rem var(--font-heading); letter-spacing: -.035em; }
+    .brand-copy span { margin-top: 3px; color: #78879a; font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 29px; }
+    .nav-links > a:not(.button) { color: #516176; font-size: .88rem; font-weight: 600; transition: color .2s; }
+    .nav-links > a:not(.button):hover, .nav-links > a[aria-current="page"] { color: var(--blue); }
+    .nav-links .button { min-height: 43px; padding: 0 16px; }
+    .menu-toggle {
+      display: none; width: 44px; height: 44px; align-items: center; justify-content: center;
+      border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--navy);
+    }
+    .menu-toggle svg { width: 22px; height: 22px; }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden; padding: 78px 0 84px;
+      background:
+        radial-gradient(ellipse at 87% 17%, rgba(108,174,255,.22), transparent 34%),
+        linear-gradient(117deg, #f8fbff 0%, #fff 47%, #f0f7ff 100%);
+    }
+    .hero::after {
+      position: absolute; right: -120px; bottom: -240px; width: 520px; height: 520px;
+      border: 1px solid rgba(40,116,208,.1); border-radius: 50%; content: "";
+      box-shadow: 0 0 0 55px rgba(40,116,208,.025), 0 0 0 110px rgba(40,116,208,.02);
+      pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 54px; }
+    .hero-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .hero-brand img {
+      width: 58px; height: 58px; padding: 5px; border: 1px solid var(--line);
+      border-radius: 16px; background: var(--white); object-fit: contain;
+      box-shadow: 0 8px 25px rgba(16,39,71,.07);
+    }
+    .hero-brand span { color: #66778d; font-size: .79rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .hero h1 {
+      max-width: 600px; margin: 0; color: var(--navy);
+      font: 800 clamp(2.65rem, 5.2vw, 4.25rem)/1.08 var(--font-heading);
+      letter-spacing: -.065em;
+    }
+    .hero h1 em { color: var(--blue); font-style: normal; }
+    .hero-copy > p { max-width: 520px; margin: 21px 0 27px; color: #607087; font-size: 1.06rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 22px; color: #718198; font-size: .83rem; }
+    .hero-note svg { width: 18px; height: 18px; color: var(--blue); }
+    .hero-art { position: relative; min-height: 430px; display: grid; place-items: center; }
+    .hero-glow {
+      position: absolute; width: min(410px, 85%); aspect-ratio: 1;
+      border-radius: 50%; background: linear-gradient(140deg, #e1efff, #f5f9ff 68%);
+      box-shadow: inset 0 0 0 1px rgba(78,143,218,.08);
+    }
+    .hero-print {
+      position: relative; width: min(350px, 82%); height: 296px; transform: rotate(-5deg);
+      border: 1px solid #dfe9f3; border-radius: 18px; background: white;
+      box-shadow: 0 30px 65px rgba(16,39,71,.17); overflow: hidden;
+    }
+    .hero-print-top { height: 39px; display: flex; align-items: center; gap: 6px; padding: 0 15px; border-bottom: 1px solid #edf1f5; }
+    .hero-print-top i { width: 7px; height: 7px; border-radius: 50%; background: #d7e3f0; }
+    .hero-print-body { display: grid; height: calc(100% - 39px); grid-template-columns: .86fr 1.14fr; padding: 18px; gap: 13px; }
+    .hero-poster {
+      position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 13px; border-radius: 10px;
+      background: linear-gradient(155deg, #62a7f4 0%, #276dc0 58%, #153b71 100%);
+    }
+    .hero-poster::before { position: absolute; top: -27px; right: -20px; width: 130px; height: 130px; border: 1px solid rgba(255,255,255,.42); border-radius: 50%; content: ""; box-shadow: 0 0 0 17px rgba(255,255,255,.08), 0 0 0 37px rgba(255,255,255,.06); }
+    .poster-kicker { position: relative; color: #d8ecff; font-size: .51rem; letter-spacing: .16em; }
+    .poster-title { position: relative; max-width: 130px; margin: 5px 0 9px; color: white; font: 800 1.18rem/1.02 var(--font-heading); letter-spacing: -.05em; }
+    .poster-lines { position: relative; width: 82%; height: 4px; border-radius: 5px; background: rgba(255,255,255,.62); box-shadow: 0 8px 0 rgba(255,255,255,.25); }
+    .hero-samples { display: flex; flex-direction: column; gap: 10px; }
+    .sample-card {
+      flex: 1; display: flex; align-items: center; gap: 10px; padding: 10px;
+      border: 1px solid #e8edf3; border-radius: 10px; background: #fff;
+    }
+    .sample-shape { position: relative; width: 41px; height: 47px; flex: 0 0 auto; border-radius: 7px; background: #edf5ff; }
+    .sample-shape::before, .sample-shape::after { position: absolute; left: 8px; height: 3px; border-radius: 3px; content: ""; background: #75a8e0; }
+    .sample-shape::before { top: 11px; width: 23px; }
+    .sample-shape::after { top: 19px; width: 16px; background: #cadcf0; box-shadow: 0 8px 0 #cadcf0; }
+    .sample-shape--badge { background: #e9f4f3; }
+    .sample-shape--badge::before { width: 16px; height: 16px; top: 8px; left: 12px; border-radius: 50%; background: #4e9b91; }
+    .sample-shape--badge::after { top: 29px; left: 8px; width: 25px; background: #94c3bd; box-shadow: 0 6px 0 #c4dfdc; }
+    .sample-shape--paper { height: 41px; background: #fff3e8; }
+    .sample-shape--paper::before { background: #e0a46e; }
+    .sample-copy { min-width: 0; }
+    .sample-copy b { display: block; color: var(--navy); font: 700 .67rem var(--font-heading); }
+    .sample-copy i { display: block; width: 57px; height: 3px; margin-top: 6px; border-radius: 4px; background: #e6edf5; box-shadow: 0 6px 0 #f0f3f7; }
+    .floating-stamp {
+      position: absolute; right: 2%; bottom: 8%; z-index: 2; display: flex; align-items: center; gap: 9px;
+      padding: 12px 15px; border: 1px solid rgba(255,255,255,.8); border-radius: 14px;
+      background: rgba(255,255,255,.92); box-shadow: 0 14px 35px rgba(20,54,94,.12); backdrop-filter: blur(8px);
+    }
+    .stamp-icon { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; background: var(--blue-soft); color: var(--blue); }
+    .stamp-icon svg { width: 19px; height: 19px; }
+    .floating-stamp b { display: block; color: var(--navy); font: 700 .73rem var(--font-heading); }
+    .floating-stamp span { display: block; color: #75849a; font-size: .66rem; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 80px; }
+    .about-visual {
+      position: relative; min-height: 365px; overflow: hidden; display: grid; place-items: center;
+      border-radius: 28px; background: linear-gradient(145deg, #eff6ff, #dcecff);
+    }
+    .about-visual::before, .about-visual::after { position: absolute; border: 1px solid rgba(40,116,208,.15); border-radius: 50%; content: ""; }
+    .about-visual::before { width: 290px; height: 290px; }
+    .about-visual::after { width: 375px; height: 375px; }
+    .about-paper {
+      position: relative; z-index: 1; width: 205px; height: 245px; padding: 23px;
+      transform: rotate(7deg); border: 1px solid #e7edf4; border-radius: 13px;
+      background: var(--white); box-shadow: 0 23px 42px rgba(23,65,112,.18);
+    }
+    .about-paper::before { display: block; width: 44px; height: 6px; margin-bottom: 17px; border-radius: 4px; content: ""; background: var(--blue); }
+    .paper-art-title { color: var(--navy); font: 800 1.4rem/1.05 var(--font-heading); letter-spacing: -.055em; }
+    .paper-art-title span { color: var(--blue); }
+    .paper-art-shape { height: 78px; margin: 15px -23px 14px; background: linear-gradient(130deg, #8ec4ff, #276fc2 70%); clip-path: polygon(0 40%, 38% 0, 66% 33%, 100% 9%, 100% 100%, 0 100%); }
+    .paper-art-lines { width: 90%; height: 4px; border-radius: 4px; background: #dbe5f0; box-shadow: 0 9px 0 #edf1f5, 0 18px 0 #edf1f5; }
+    .about-badge {
+      position: absolute; z-index: 2; right: 9%; bottom: 11%; display: grid; width: 112px; height: 112px;
+      align-content: center; justify-items: center; border: 7px solid rgba(255,255,255,.75);
+      border-radius: 50%; background: var(--navy); color: white; box-shadow: 0 15px 32px rgba(16,39,71,.2);
+    }
+    .about-badge strong { font: 800 1.6rem var(--font-heading); }
+    .about-badge span { font-size: .61rem; letter-spacing: .08em; text-transform: uppercase; }
+    .about-copy h2 { margin: 13px 0 16px; color: var(--navy); font: 800 clamp(2rem, 4vw, 2.8rem)/1.15 var(--font-heading); letter-spacing: -.05em; }
+    .about-copy p { margin: 0 0 13px; color: var(--muted); }
+    .about-points { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 25px; }
+    .about-point { display: flex; align-items: center; gap: 9px; color: #3c526d; font-size: .86rem; font-weight: 600; }
+    .check-mark { display: grid; width: 24px; height: 24px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #e9f5ff; color: var(--blue); font-size: .8rem; font-weight: 800; }
+
+    /* Product catalogue */
+    .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .product-card {
+      overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line);
+      border-radius: 17px; background: var(--white); transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .product-card:hover { transform: translateY(-5px); border-color: #d0e2f6; box-shadow: 0 17px 38px rgba(20,54,94,.1); }
+    .product-art {
+      position: relative; overflow: hidden; aspect-ratio: 1.55;
+      background: #f3f7fb;
+    }
+    .product-photos {
+      position: absolute; inset: 0; z-index: 1; display: grid; grid-auto-flow: column;
+      grid-auto-columns: minmax(0, 1fr); gap: 3px; padding: 7px;
+    }
+    .product-photos--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .product-photos--3 {
+      grid-auto-flow: row; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+    }
+    .product-photos--3 img:first-child { grid-row: span 2; }
+    .product-photos img {
+      width: 100%; height: 100%; min-width: 0; min-height: 0; border-radius: 7px;
+      background: #fff; object-fit: contain;
+    }
+    .art-label {
+      position: absolute; z-index: 2; top: 12px; left: 13px; color: #8594a8;
+      font-size: .57rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .art-object {
+      position: relative; z-index: 1; display: flex; width: 68%; height: 91px;
+      flex-direction: column; justify-content: flex-end; overflow: hidden; padding: 10px;
+      transform: rotate(-4deg); border: 1px solid rgba(20,65,113,.12); border-radius: 8px;
+      background: linear-gradient(135deg, #55a2ed, #184d8e); box-shadow: 0 12px 22px rgba(29,73,121,.2);
+    }
+    .art-object strong { position: relative; z-index: 1; color: white; font: 800 .84rem/1.05 var(--font-heading); letter-spacing: -.03em; }
+    .art-object span { position: relative; z-index: 1; width: 58%; height: 3px; margin-top: 7px; border-radius: 3px; background: rgba(255,255,255,.65); box-shadow: 0 6px 0 rgba(255,255,255,.25); }
+    .art-object--x { width: 54%; height: 105px; padding-bottom: 13px; clip-path: polygon(6% 0,94% 0,100% 100%,0 100%); border-radius: 3px; background: linear-gradient(150deg,#79b9f4,#2866a9); }
+    .art-object--id { width: 50%; height: 83px; align-items: center; justify-content: center; padding: 7px; transform: rotate(5deg); border-radius: 11px; background: #fff; }
+    .art-object--id::before { width: 28px; height: 28px; margin-bottom: 5px; border-radius: 50%; content: ""; background: linear-gradient(145deg,#aad3fa,#4c87c2); }
+    .art-object--id strong { color: var(--navy); font-size: .63rem; }
+    .art-object--id span { width: 42px; height: 2px; margin-top: 4px; background: #b7c9dc; box-shadow: none; }
+    .art-object--tag { width: 48%; height: 91px; align-items: center; justify-content: center; border-radius: 9px; background: #fff; }
+    .art-object--tag::before { position: absolute; top: -11px; width: 15px; height: 15px; border: 2px solid #d0dce8; border-radius: 50%; content: ""; }
+    .art-object--tag strong { color: #275b91; font-size: .78rem; }
+    .art-object--tag span { width: 40px; height: 2px; background: #c9d8e8; box-shadow: none; }
+    .art-object--brochure { width: 55%; height: 99px; padding: 12px; transform: rotate(5deg); background: linear-gradient(145deg,#f6bd7b,#e68158); }
+    .art-object--receipt { width: 44%; height: 108px; padding: 13px 10px; transform: rotate(2deg); border-radius: 3px; background: #fff; }
+    .art-object--receipt strong { color: #315372; font-size: .64rem; }
+    .art-object--receipt span { width: 100%; height: 2px; background: #c5d2df; box-shadow: 0 7px 0 #e4eaf0, 0 14px 0 #e4eaf0; }
+    .art-object--invite { width: 58%; height: 91px; align-items: center; justify-content: center; transform: rotate(-2deg); border: 1px solid #eadbc5; background: #fffaf0; }
+    .art-object--invite strong { color: #ad8450; font: 600 .68rem var(--font-heading); letter-spacing: .16em; }
+    .art-object--invite span { width: 35px; height: 1px; background: #c6a674; box-shadow: none; }
+    .art-object--stamp { width: 58px; height: 58px; align-items: center; justify-content: center; padding: 0; transform: rotate(-5deg); border: 0; border-radius: 13px; background: linear-gradient(145deg,#4c91d5,#1e4f80); }
+    .art-object--stamp::before { width: 29px; height: 29px; border: 2px solid rgba(255,255,255,.86); border-radius: 50%; content: ""; }
+    .art-object--stamp strong, .art-object--stamp span { display: none; }
+    .art-object--mug { width: 65px; height: 69px; align-items: center; justify-content: center; overflow: visible; padding: 0; transform: rotate(0); border: 0; border-radius: 5px 5px 17px 17px; background: linear-gradient(90deg,#f5f7fa,#fff 35%,#e4edf5); box-shadow: 0 12px 20px rgba(29,73,121,.16); }
+    .art-object--mug::after { position: absolute; top: 17px; right: -19px; width: 23px; height: 27px; border: 5px solid #edf2f7; border-left: 0; border-radius: 0 15px 15px 0; content: ""; }
+    .art-object--mug strong { color: #3180ce; font-size: .6rem; }
+    .art-object--mug span { display: none; }
+    .art-object--lanyard { width: 57px; height: 76px; align-items: center; padding: 0; transform: rotate(-5deg); border: 0; border-radius: 22px 22px 5px 5px; background: linear-gradient(90deg,#286db5,#4f9ce8,#286db5); }
+    .art-object--lanyard::before { position: absolute; top: 1px; width: 28px; height: 34px; border: 6px solid #d9e8f7; border-bottom: 0; border-radius: 20px 20px 0 0; content: ""; }
+    .art-object--lanyard strong, .art-object--lanyard span { display: none; }
+    .art-object--keychain { width: 74px; height: 74px; align-items: center; justify-content: center; padding: 0; transform: rotate(8deg); border-radius: 50%; background: linear-gradient(145deg,#8ec6f7,#3379bd); }
+    .art-object--keychain::before { position: absolute; top: -14px; width: 19px; height: 19px; border: 4px solid #b5c8dc; border-radius: 50%; content: ""; }
+    .art-object--keychain strong { font-size: .58rem; }
+    .art-object--keychain span { display: none; }
+    .art-object--book { width: 64px; height: 93px; padding: 11px 8px; transform: rotate(5deg); border-left: 6px solid #244e78; border-radius: 3px; background: linear-gradient(130deg,#5491c7,#23527d); }
+    .art-object--book strong { font-size: .65rem; }
+    .art-object--medal { width: 64px; height: 64px; align-items: center; justify-content: center; padding: 0; transform: rotate(0); border: 0; border-radius: 50%; background: linear-gradient(145deg,#f0cf75,#bd8d34); box-shadow: 0 0 0 6px #f7e8bb, 0 12px 20px rgba(120,91,36,.2); }
+    .art-object--medal::before { position: absolute; top: -34px; width: 17px; height: 41px; background: linear-gradient(90deg,#548bb9,#95c7eb); content: ""; }
+    .art-object--medal strong { font-size: 1rem; }
+    .art-object--medal span { display: none; }
+    .art-object--blue { background: linear-gradient(135deg,#62a8ed,#1e4f8c); }
+    .art-object--coral { background: linear-gradient(135deg,#f5b584,#de725a); }
+    .art-object--mint { background: linear-gradient(135deg,#95d0ca,#3e8c85); }
+    .product-content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 17px; }
+    .product-content h3 { margin: 0 0 6px; color: var(--navy); font: 800 .98rem var(--font-heading); letter-spacing: -.025em; }
+    .product-content p { min-height: 43px; margin: 0 0 15px; color: var(--muted); font-size: .79rem; line-height: 1.55; }
+    .product-content .button { width: 100%; margin-top: auto; }
+
+    /* Benefits */
+    .benefit-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .benefit-card { min-height: 203px; padding: 23px 19px; border: 1px solid #e4edf6; border-radius: 17px; background: #fff; }
+    .benefit-icon { display: grid; width: 45px; height: 45px; margin-bottom: 20px; place-items: center; border-radius: 13px; background: var(--blue-soft); color: var(--blue); }
+    .benefit-icon svg { width: 22px; height: 22px; }
+    .benefit-card h3 { margin: 0 0 7px; color: var(--navy); font: 800 .91rem/1.35 var(--font-heading); }
+    .benefit-card p { margin: 0; color: var(--muted); font-size: .77rem; line-height: 1.55; }
+
+    /* Gallery */
+    .gallery-grid { display: grid; grid-template-columns: 1.2fr .8fr .8fr; grid-template-rows: 190px 190px; gap: 15px; }
+    .gallery-item {
+      position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: 17px;
+      border-radius: 17px; background: #dbeaff;
+    }
+    .gallery-item:first-child { grid-row: span 2; }
+    .gallery-item:nth-child(2) { background: #e4f1ed; }
+    .gallery-item:nth-child(3) { background: #fff0df; }
+    .gallery-item:nth-child(4) { background: #e9eaff; }
+    .gallery-item:nth-child(5) { background: #e4eef9; }
+    .gallery-item:nth-child(6) { background: #f6e8e7; }
+    .gallery-scene { position: absolute; inset: 0; overflow: hidden; display: grid; place-items: center; }
+    .gallery-scene::before { position: absolute; top: -48px; right: -20px; width: 170px; height: 170px; border: 1px solid rgba(255,255,255,.62); border-radius: 50%; content: ""; box-shadow: 0 0 0 22px rgba(255,255,255,.15); }
+    .gallery-object { position: relative; z-index: 1; width: 58%; height: 62%; display: flex; flex-direction: column; justify-content: flex-end; padding: 15px; transform: rotate(-5deg); border-radius: 8px; background: linear-gradient(140deg,#5fa7ed,#1a4d87); box-shadow: 0 18px 30px rgba(24,62,104,.2); }
+    .gallery-object b { color: white; font: 800 clamp(.75rem, 1.3vw, 1.05rem)/1.05 var(--font-heading); }
+    .gallery-object i { width: 56%; height: 3px; margin-top: 8px; border-radius: 3px; background: rgba(255,255,255,.68); box-shadow: 0 7px 0 rgba(255,255,255,.28); }
+    .gallery-object--id { width: 75px; height: 105px; align-items: center; justify-content: center; padding: 8px; transform: rotate(6deg); background: #fff; }
+    .gallery-object--id::before { width: 31px; height: 31px; margin-bottom: 8px; border-radius: 50%; content: ""; background: #80b4e8; }
+    .gallery-object--id b { color: var(--navy); font-size: .65rem; }
+    .gallery-object--id i { width: 42px; height: 2px; background: #c4d2e0; box-shadow: none; }
+    .gallery-object--paper { width: 79px; height: 111px; padding: 12px 9px; transform: rotate(3deg); background: #fff; }
+    .gallery-object--paper b { color: #45627d; font-size: .7rem; }
+    .gallery-object--paper i { width: 100%; height: 2px; background: #c4d2e0; box-shadow: 0 7px 0 #e3eaf0, 0 14px 0 #e3eaf0; }
+    .gallery-object--mug { width: 67px; height: 73px; align-items: center; justify-content: center; padding: 0; transform: rotate(0); border-radius: 5px 5px 17px 17px; background: #fff; }
+    .gallery-object--mug::after { position: absolute; top: 18px; right: -20px; width: 24px; height: 28px; border: 5px solid #fff; border-left: 0; border-radius: 0 14px 14px 0; content: ""; }
+    .gallery-object--mug b { color: var(--blue); font-size: .6rem; }
+    .gallery-object--mug i { display: none; }
+    .gallery-object--tag { width: 122px; height: 72px; align-items: center; justify-content: center; padding: 8px; transform: rotate(-2deg); border: 1px solid #e6d6c1; background: #fffaf1; }
+    .gallery-object--tag b { color: #a77c49; font-size: .7rem; letter-spacing: .1em; }
+    .gallery-object--tag i { width: 33px; height: 1px; background: #c7a576; box-shadow: none; }
+    .gallery-object--merch { width: 87px; height: 87px; align-items: center; justify-content: center; padding: 0; transform: rotate(6deg); border-radius: 50%; background: linear-gradient(140deg,#75a9db,#2d5a89); }
+    .gallery-object--merch b { font-size: .7rem; }
+    .gallery-object--merch i { display: none; }
+    .gallery-caption { position: relative; z-index: 2; color: var(--navy); font: 800 .84rem var(--font-heading); }
+    .gallery-item:first-child .gallery-caption { color: white; text-shadow: 0 2px 9px rgba(5,24,49,.38); }
+    .gallery-item:first-child::after { position: absolute; inset: 35% 0 0; content: ""; background: linear-gradient(transparent,rgba(8,28,53,.42)); }
+
+    /* CTA and location */
+    .cta-band { position: relative; overflow: hidden; padding: 64px; border-radius: 27px; background: linear-gradient(116deg,#102747,#194d83 74%,#286caa); color: #fff; }
+    .cta-band::after { position: absolute; top: -120px; right: -40px; width: 360px; height: 360px; border: 1px solid rgba(255,255,255,.17); border-radius: 50%; content: ""; box-shadow: 0 0 0 42px rgba(255,255,255,.035), 0 0 0 84px rgba(255,255,255,.025); }
+    .cta-content { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .cta-copy { max-width: 600px; }
+    .cta-copy .eyebrow { color: #9dcaff; }
+    .cta-copy h2 { margin: 12px 0 10px; font: 800 clamp(1.8rem, 3.4vw, 2.55rem)/1.15 var(--font-heading); letter-spacing: -.045em; }
+    .cta-copy p { max-width: 515px; margin: 0; color: #c6d9ee; }
+    .cta-content .button { flex: 0 0 auto; }
+    .location-grid { display: grid; grid-template-columns: 1fr .9fr; gap: 22px; }
+    .location-card, .contact-card { padding: 29px; border: 1px solid var(--line); border-radius: 19px; background: #fff; }
+    .location-top { display: flex; align-items: flex-start; gap: 15px; }
+    .location-icon { display: grid; width: 47px; height: 47px; flex: 0 0 auto; place-items: center; border-radius: 14px; background: var(--blue-soft); color: var(--blue); }
+    .location-icon svg { width: 23px; height: 23px; }
+    .location-card h3, .contact-card h3 { margin: 1px 0 6px; color: var(--navy); font: 800 1.1rem var(--font-heading); }
+    .location-card p, .contact-card p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .location-card .button { margin: 24px 0 0 62px; }
+    .contact-card { display: flex; flex-direction: column; justify-content: center; background: var(--blue-pale); }
+    .contact-card .button { align-self: flex-start; margin-top: 18px; }
+    .contact-number { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--navy); font-weight: 700; }
+    .contact-number svg { width: 17px; height: 17px; color: var(--green); }
+
+    /* Footer and floating actions */
+    .site-footer { padding: 34px 0 25px; border-top: 1px solid var(--line); background: #fbfdff; }
+    .footer-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 26px; }
+    .footer-description { max-width: 290px; margin: 11px 0 0; color: var(--muted); font-size: .82rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #63748a; font-size: .84rem; font-weight: 600; }
+    .footer-links a:hover { color: var(--blue); }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 16px; padding-top: 17px; border-top: 1px solid var(--line); color: #8290a2; font-size: .76rem; }
+    .floating-actions { position: fixed; z-index: 15; right: 22px; bottom: 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .floating-whatsapp, .back-to-top {
+      display: grid; width: 53px; height: 53px; place-items: center; border: 0; border-radius: 50%;
+      color: #fff; box-shadow: 0 9px 25px rgba(16,39,71,.2); transition: transform .2s, opacity .2s, visibility .2s;
+    }
+    .floating-whatsapp { background: var(--green); }
+    .floating-whatsapp:hover, .back-to-top:hover { transform: translateY(-3px); }
+    .floating-whatsapp svg { width: 25px; height: 25px; }
+    .back-to-top { visibility: hidden; opacity: 0; background: var(--navy); cursor: pointer; }
+    .back-to-top.is-visible { visibility: visible; opacity: 1; }
+    .back-to-top svg { width: 20px; height: 20px; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 980px) {
+      .nav-links { gap: 18px; }
+      .nav-links > a:not(.button) { font-size: .83rem; }
+      .hero-grid { gap: 28px; }
+      .about-grid { gap: 45px; }
+      .product-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+      .benefit-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(100% - 36px, 600px); }
+      .section { padding: 77px 0; }
+      .nav-wrap { min-height: 70px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none;
+        align-items: stretch; gap: 0; padding: 9px 20px 18px; border-bottom: 1px solid var(--line);
+        background: white; box-shadow: 0 15px 24px rgba(16,39,71,.08);
+      }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links > a:not(.button) { padding: 11px 4px; border-bottom: 1px solid #f0f3f7; font-size: .95rem; }
+      .nav-links .button { margin-top: 13px; }
+      .hero { padding: 55px 0 62px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 8px; }
+      .hero-copy { text-align: center; }
+      .hero-brand, .hero-actions, .hero-note { justify-content: center; }
+      .hero-copy > p { margin-inline: auto; }
+      .hero h1 { margin-inline: auto; font-size: clamp(2.7rem, 10vw, 3.7rem); }
+      .hero-art { min-height: 350px; }
+      .hero-print { width: min(330px, 80%); height: 275px; }
+      .floating-stamp { right: 1%; bottom: 5%; }
+      .about-grid { grid-template-columns: 1fr; gap: 37px; }
+      .about-visual { min-height: 320px; }
+      .about-copy { order: -1; }
+      .product-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+      .product-art { aspect-ratio: 1.4; }
+      .product-content { padding: 14px; }
+      .product-content h3 { font-size: .91rem; }
+      .benefit-grid { grid-template-columns: repeat(2,1fr); }
+      .benefit-card { min-height: 183px; padding: 18px; }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); grid-template-rows: 180px 155px 155px; gap: 12px; }
+      .gallery-item:first-child { grid-row: span 2; }
+      .gallery-item { padding: 13px; }
+      .cta-band { padding: 42px 28px; }
+      .cta-content { align-items: flex-start; flex-direction: column; }
+      .location-grid { grid-template-columns: 1fr; }
+      .footer-main { align-items: flex-start; flex-direction: column; }
+      .footer-bottom { flex-direction: column; gap: 4px; }
+      .floating-actions { right: 15px; bottom: 15px; }
+    }
+    @media (max-width: 420px) {
+      .container { width: calc(100% - 32px); }
+      .brand-copy strong { font-size: .88rem; }
+      .brand-copy span { font-size: .61rem; }
+      .brand-logo { width: 43px; height: 43px; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .button { width: 100%; }
+      .hero-art { min-height: 310px; }
+      .hero-print { height: 250px; }
+      .hero-print-body { padding: 13px; gap: 9px; }
+      .floating-stamp { right: -2px; padding: 9px 10px; }
+      .floating-stamp b { font-size: .67rem; }
+      .about-points { grid-template-columns: 1fr; }
+      .product-content p { min-height: 55px; font-size: .76rem; }
+      .product-content .button { min-height: 39px; padding: 0 9px; font-size: .77rem; }
+      .benefit-grid { gap: 10px; }
+      .benefit-card { min-height: 195px; padding: 15px; }
+      .gallery-grid { grid-template-rows: 160px 137px 137px; }
+      .location-card, .contact-card { padding: 22px; }
+      .location-card .button { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="sr-only" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.9a8.2 8.2 0 1 1 16-3.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 8.1c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-1.9.6-1.1-.2-2.4-.9-3.6-2-1.2-1.1-2-2.5-2.3-3.5-.3-1 .1-1.9.8-2.4Z" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.3 3.5h2.5l1.3 4-1.8 1.5a15 15 0 0 0 5.7 5.7l1.5-1.8 4 1.3v2.5c0 1.1-.9 2-2 2C10 18.7 5.3 14 5.3 7.5c0-1.1.9-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="4" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="14" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="14" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m14.5 9.5 5-5M16 4.5h3.5V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19v-1.5A4.5 4.5 0 0 1 8 13h2a4.5 4.5 0 0 1 4.5 4.5V19ZM16 5.5a3 3 0 0 1 0 5.8M17 13h.5a3.5 3.5 0 0 1 3.5 3.5V19h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.5 8.6 8.6 0 0 1-3.5-.7L4 20l1.3-3.8A7.2 7.2 0 0 1 4 11.5 7.5 7.5 0 0 1 12 4a7.5 7.5 0 0 1 8 7.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 12h.01M12 12h.01M16 12h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="P2 Print Putra Printing - ke beranda">
+        <img class="brand-logo" src="assets/logo-p2-printing.png.jpeg" alt="Logo P2 Print Putra Printing">
+        <span class="brand-copy"><strong>P2 Print</strong><span>Putra Printing</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-navigation">
+        <svg aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Navigasi utama">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#produk">Produk</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#kontak">Kontak</a>
+        <a class="button button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main">Hubungi Kami <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-brand">
+            <img src="assets/logo-p2-printing.png.jpeg" alt="Logo P2 Print Putra Printing">
+            <span>Percetakan digital • Cirebon</span>
+          </div>
+          <h1>Solusi cetak berkualitas <em>untuk kebutuhan Anda.</em></h1>
+          <p>Dari kebutuhan promosi hingga produk custom, P2 Print siap membantu mewujudkan kebutuhan cetak Anda dengan layanan yang mudah dikonsultasikan.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main">
+              <svg aria-hidden="true"><use href="#i-whatsapp"></use></svg> Konsultasi Cetak
+            </a>
+            <a class="button button--outline" href="#produk">Jelajahi Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="hero-note"><svg aria-hidden="true"><use href="#i-pin"></use></svg> Melayani kebutuhan cetak di Kecomberan, Talun, Cirebon</div>
+        </div>
+        <div class="hero-art reveal" aria-label="Ilustrasi produk percetakan" role="img">
+          <div class="hero-glow"></div>
+          <div class="hero-print">
+            <div class="hero-print-top"><i></i><i></i><i></i></div>
+            <div class="hero-print-body">
+              <div class="hero-poster"><span class="poster-kicker">IDE CETAK ANDA</span><strong class="poster-title">Tampil<br>lebih berkesan.</strong><span class="poster-lines"></span></div>
+              <div class="hero-samples">
+                <div class="sample-card"><div class="sample-shape"></div><div class="sample-copy"><b>Materi Promosi</b><i></i></div></div>
+                <div class="sample-card"><div class="sample-shape sample-shape--badge"></div><div class="sample-copy"><b>Identitas Bisnis</b><i></i></div></div>
+                <div class="sample-card"><div class="sample-shape sample-shape--paper"></div><div class="sample-copy"><b>Produk Custom</b><i></i></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-stamp"><span class="stamp-icon"><svg aria-hidden="true"><use href="#i-grid"></use></svg></span><span><b>Banyak pilihan cetak</b><span>Untuk beragam kebutuhan</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang">
+      <div class="container about-grid">
+        <div class="about-visual reveal" role="img" aria-label="Ilustrasi desain cetak P2 Print">
+          <div class="about-paper"><div class="paper-art-title">CETAK<br><span>IDE ANDA.</span></div><div class="paper-art-shape"></div><div class="paper-art-lines"></div></div>
+          <div class="about-badge"><strong>P2</strong><span>Putra Printing</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">Tentang P2 Print</span>
+          <h2>Cetak kebutuhan Anda, mulai dari satu tempat.</h2>
+          <p>P2 Print Putra Printing merupakan usaha percetakan digital yang melayani beragam kebutuhan cetak masyarakat, pelajar, mahasiswa, pelaku UMKM, sekolah, hingga instansi.</p>
+          <p>Kami menyediakan produk untuk promosi, identitas, perlengkapan usaha, merchandise, dan kebutuhan personal. Sampaikan kebutuhan Anda—kami siap membantu berkonsultasi tentang pilihan produk cetak yang sesuai.</p>
+          <div class="about-points">
+            <div class="about-point"><span class="check-mark">✓</span> Pilihan produk beragam</div>
+            <div class="about-point"><span class="check-mark">✓</span> Personal maupun usaha</div>
+            <div class="about-point"><span class="check-mark">✓</span> Bisa konsultasi produk</div>
+            <div class="about-point"><span class="check-mark">✓</span> Lokasi di Kabupaten Cirebon</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="produk">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Produk & layanan</span>
+          <h2>Berbagai kebutuhan cetak, dalam satu katalog.</h2>
+          <p>Pilih produk yang Anda perlukan, lalu tanyakan detailnya langsung kepada kami melalui WhatsApp.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Promosi luar ruang</span><div class="art-object"><strong>IDE BESAR<br>DIMULAI DI SINI</strong><span></span></div></div><div class="product-content"><h3>Banner dan Spanduk</h3><p>Media promosi untuk kegiatan, usaha, dan kebutuhan informasi.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Banner%20dan%20Spanduk." data-wa-product="Banner dan Spanduk">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Display promosi</span><div class="art-object art-object--x"><strong>HADIRKAN<br>IDE ANDA</strong><span></span></div></div><div class="product-content"><h3>X Banner</h3><p>Display praktis untuk memperkenalkan informasi dan promosi.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20X%20Banner." data-wa-product="X Banner">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Identitas</span><div class="art-object art-object--id"><strong>IDENTITAS</strong><span></span></div></div><div class="product-content"><h3>ID Card</h3><p>Kartu identitas untuk anggota, karyawan, maupun kegiatan.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20ID%20Card." data-wa-product="ID Card">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Identitas personal</span><div class="art-object art-object--tag"><strong>NAMA ANDA</strong><span></span></div></div><div class="product-content"><h3>Name Tag</h3><p>Name tag untuk melengkapi identitas dan kebutuhan acara.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Name%20Tag." data-wa-product="Name Tag">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Media informasi</span><div class="art-object art-object--brochure"><strong>KENALI<br>LEBIH DEKAT</strong><span></span></div></div><div class="product-content"><h3>Brosur</h3><p>Media cetak untuk menyampaikan informasi produk atau layanan.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Brosur." data-wa-product="Brosur">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Perlengkapan usaha</span><div class="art-object art-object--receipt"><strong>NOTA<br>PEMBELIAN</strong><span></span></div></div><div class="product-content"><h3>Nota</h3><p>Nota untuk mendukung pencatatan transaksi usaha Anda.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Nota." data-wa-product="Nota">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Momen spesial</span><div class="art-object art-object--invite"><strong>UNDANGAN</strong><span></span></div></div><div class="product-content"><h3>Undangan</h3><p>Undangan cetak untuk acara dan momen istimewa Anda.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Undangan." data-wa-product="Undangan">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Identitas usaha</span><div class="art-object art-object--stamp"><strong></strong><span></span></div></div><div class="product-content"><h3>Stempel</h3><p>Stempel untuk kebutuhan administrasi maupun identitas usaha.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Stempel." data-wa-product="Stempel">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Hadiah personal</span><div class="art-object art-object--mug"><strong>IDE ANDA</strong><span></span></div></div><div class="product-content"><h3>Mug Custom</h3><p>Mug dengan desain personal untuk hadiah atau kebutuhan usaha.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Mug%20Custom." data-wa-product="Mug Custom">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Perlengkapan acara</span><div class="art-object art-object--lanyard"><strong></strong><span></span></div></div><div class="product-content"><h3>Lanyard</h3><p>Tali gantungan untuk kartu identitas dan kegiatan Anda.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Lanyard." data-wa-product="Lanyard">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Merchandise custom</span><div class="art-object art-object--keychain"><strong>P2</strong><span></span></div></div><div class="product-content"><h3>Gantungan Kunci Custom</h3><p>Gantungan kunci dengan desain custom untuk suvenir atau promosi.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Gantungan%20Kunci%20Custom." data-wa-product="Gantungan Kunci Custom">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Kebutuhan religi</span><div class="art-object art-object--book"><strong>BUKU<br>YASIN</strong><span></span></div></div><div class="product-content"><h3>Buku Yasin</h3><p>Buku Yasin untuk kebutuhan keluarga dan acara keagamaan.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Buku%20Yasin." data-wa-product="Buku Yasin">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+          <article class="product-card reveal"><div class="product-art"><span class="art-label">Apresiasi kelulusan</span><div class="art-object art-object--medal"><strong>★</strong><span></span></div></div><div class="product-content"><h3>Medali Wisuda</h3><p>Medali untuk melengkapi perayaan dan momen kelulusan.</p><a class="button button--outline button--small" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20Medali%20Wisuda." data-wa-product="Medali Wisuda">Tanya Produk <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keunggulan">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <span class="eyebrow">Mengapa P2 Print</span>
+          <h2>Layanan yang memudahkan kebutuhan cetak Anda.</h2>
+          <p>Kami berupaya memberikan pengalaman pemesanan yang jelas dan membantu, dari mengenali produk hingga berkonsultasi.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal"><span class="benefit-icon"><svg aria-hidden="true"><use href="#i-grid"></use></svg></span><h3>Produk beragam</h3><p>Pilihan produk percetakan untuk berbagai kebutuhan.</p></article>
+          <article class="benefit-card reveal"><span class="benefit-icon"><svg aria-hidden="true"><use href="#i-target"></use></svg></span><h3>Dukung promosi</h3><p>Media cetak untuk mendukung promosi dan identitas bisnis.</p></article>
+          <article class="benefit-card reveal"><span class="benefit-icon"><svg aria-hidden="true"><use href="#i-users"></use></svg></span><h3>Personal & usaha</h3><p>Melayani kebutuhan personal, komunitas, hingga usaha.</p></article>
+          <article class="benefit-card reveal"><span class="benefit-icon"><svg aria-hidden="true"><use href="#i-chat"></use></svg></span><h3>Mudah berkonsultasi</h3><p>Hubungi kami untuk membicarakan kebutuhan produk cetak.</p></article>
+          <article class="benefit-card reveal"><span class="benefit-icon"><svg aria-hidden="true"><use href="#i-star"></use></svg></span><h3>Pelayanan profesional</h3><p>Informasi dan pelayanan yang mengutamakan kenyamanan pelanggan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="galeri">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Galeri produk</span>
+          <h2>Inspirasi untuk kebutuhan cetak Anda.</h2>
+          <p>Contoh visual ilustratif untuk memperlihatkan ragam produk. Hubungi kami untuk membicarakan desain dan kebutuhan pesanan Anda.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object"><b>PROMOSIKAN<br>IDE TERBAIKMU</b><i></i></div></div><span class="gallery-caption">Banner & spanduk</span></div>
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object gallery-object--id"><b>IDENTITAS</b><i></i></div></div><span class="gallery-caption">ID Card</span></div>
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object gallery-object--paper"><b>NOTA USAHA</b><i></i></div></div><span class="gallery-caption">Nota</span></div>
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object gallery-object--mug"><b>P2 PRINT</b><i></i></div></div><span class="gallery-caption">Mug custom</span></div>
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object gallery-object--tag"><b>UNDANGAN</b><i></i></div></div><span class="gallery-caption">Undangan & name tag</span></div>
+          <div class="gallery-item reveal"><div class="gallery-scene"><div class="gallery-object gallery-object--merch"><b>MERCH</b><i></i></div></div><span class="gallery-caption">Merchandise</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pemesanan">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-content">
+            <div class="cta-copy"><span class="eyebrow">Mulai konsultasi</span><h2>Ada ide cetak yang ingin diwujudkan?</h2><p>Ceritakan kebutuhan produk atau acara Anda. Kami siap membantu menjawab pertanyaan seputar layanan percetakan.</p></div>
+            <a class="button button--light" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg> Pesan Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="lokasi">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Temukan kami</span>
+          <h2>Berlokasi di Kabupaten Cirebon.</h2>
+          <p>Hubungi kami sebelum berkunjung untuk menanyakan kebutuhan produk dan layanan percetakan.</p>
+        </div>
+        <div class="location-grid">
+          <article class="location-card reveal">
+            <div class="location-top"><span class="location-icon"><svg aria-hidden="true"><use href="#i-pin"></use></svg></span><div><h3>P2 Print Putra Printing</h3><p>Desa Kecomberan, Kecamatan Talun,<br>Kabupaten Cirebon, Jawa Barat, Indonesia.</p></div></div>
+            <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Desa+Kecomberan+Talun+Cirebon" target="_blank" rel="noopener noreferrer">Lihat di Google Maps <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="contact-card reveal" id="kontak">
+            <h3>Perlu informasi lebih lanjut?</h3>
+            <p>Kirim pesan kepada kami untuk konsultasi produk dan kebutuhan cetak Anda.</p>
+            <a class="contact-number" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main"><svg aria-hidden="true"><use href="#i-phone"></use></svg> 0857 2432 3418</a>
+            <a class="button" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg> WhatsApp Kami</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div>
+          <a class="brand" href="#home" aria-label="P2 Print Putra Printing - kembali ke atas">
+            <img class="brand-logo" src="assets/logo-p2-printing.png.jpeg" alt="Logo P2 Print Putra Printing">
+            <span class="brand-copy"><strong>P2 Print</strong><span>Putra Printing</span></span>
+          </a>
+          <p class="footer-description">Solusi cetak berkualitas untuk kebutuhan Anda, di Kecomberan, Talun, Kabupaten Cirebon.</p>
+        </div>
+        <nav class="footer-links" aria-label="Navigasi footer">
+          <a href="#tentang">Tentang</a><a href="#produk">Produk</a><a href="#galeri">Galeri</a><a href="#lokasi">Lokasi</a><a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> P2 Print Putra Printing. Hak cipta dilindungi.</span><span>Solusi Cetak Berkualitas untuk Kebutuhan Anda</span></div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button class="back-to-top" type="button" aria-label="Kembali ke atas"><svg aria-hidden="true"><use href="#i-top"></use></svg></button>
+    <a class="floating-whatsapp" href="https://wa.me/6285724323418?text=Halo%20P2%20Print%20Putra%20Printing%2C%20saya%20ingin%20bertanya%20mengenai%20produk%20dan%20layanan%20percetakan." data-wa="main" aria-label="Hubungi P2 Print melalui WhatsApp"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      var whatsappNumber = "6285724323418";
+      var generalMessage = "Halo P2 Print Putra Printing, saya ingin bertanya mengenai produk dan layanan percetakan.";
+      var productImages = {
+        "Banner dan Spanduk": ["banner-spanduk-1.jpg.jpg", "banner-spanduk-2.jpg.jpg", "banner-spanduk-3.jpg.jpg"],
+        "X Banner": ["x-banner-1.jpg.jpg", "x-banner-2.jpg.jpg", "x-banner-3.jpg.jpg"],
+        "ID Card": ["id-card-1.jpg.jpg", "id-card-2.jpg.jpg"],
+        "Name Tag": ["nametag-1.jpg.jpg", "nametag-2.jpg.jpg", "nametag-3.jpg.jpg"],
+        "Brosur": ["brosur.jpg.png"],
+        "Nota": ["nota.jpg.jpg"],
+        "Undangan": ["undangan.jpg.jpg"],
+        "Stempel": ["stampe.jpg.jpg"],
+        "Mug Custom": ["mug-custom.jpg.jpg"],
+        "Lanyard": ["lanyard.jpg.jpg"],
+        "Gantungan Kunci Custom": ["ganci-custom.jpg.jpg"],
+        "Buku Yasin": ["buku-yasin.jpg.jpg"],
+        "Medali Wisuda": ["medali-wisuda.jpg.jpg"]
+      };
+      var mainLinks = document.querySelectorAll("[data-wa='main']");
+      var productLinks = document.querySelectorAll("[data-wa-product]");
+
+      mainLinks.forEach(function (link) {
+        link.href = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(generalMessage);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      });
+      productLinks.forEach(function (link) {
+        var product = link.getAttribute("data-wa-product");
+        var message = "Halo P2 Print, saya ingin bertanya mengenai produk " + product + ".";
+        link.href = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        var productArt = link.closest(".product-card").querySelector(".product-art");
+        var photos = productImages[product];
+        if (!photos) {
+          throw new Error("Foto produk belum dipetakan: " + product);
+        }
+        var photoGallery = document.createElement("div");
+        photoGallery.className = "product-photos";
+        if (photos.length > 1) {
+          photoGallery.classList.add("product-photos--" + photos.length);
+        }
+        photos.forEach(function (fileName, index) {
+          var image = document.createElement("img");
+          image.src = "assets/products/" + fileName;
+          image.alt = photos.length > 1 ? product + ", foto " + (index + 1) : product;
+          image.loading = "lazy";
+          image.decoding = "async";
+          photoGallery.appendChild(image);
+        });
+        productArt.replaceChildren(photoGallery);
+      });
+
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      var menuButton = document.querySelector(".menu-toggle");
+      var navigation = document.getElementById("primary-navigation");
+      function closeMenu() {
+        navigation.classList.remove("is-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Buka menu navigasi");
+        menuButton.innerHTML = '<svg aria-hidden="true"><use href="#i-menu"></use></svg>';
+      }
+      menuButton.addEventListener("click", function () {
+        var willOpen = menuButton.getAttribute("aria-expanded") !== "true";
+        menuButton.setAttribute("aria-expanded", String(willOpen));
+        menuButton.setAttribute("aria-label", willOpen ? "Tutup menu navigasi" : "Buka menu navigasi");
+        menuButton.innerHTML = willOpen
+          ? '<svg aria-hidden="true"><use href="#i-close"></use></svg>'
+          : '<svg aria-hidden="true"><use href="#i-menu"></use></svg>';
+        navigation.classList.toggle("is-open", willOpen);
+      });
+      navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeMenu();
+          menuButton.focus();
+        }
+      });
+
+      var backToTop = document.querySelector(".back-to-top");
+      function updateScrollControls() {
+        backToTop.classList.toggle("is-visible", window.scrollY > 420);
+      }
+      window.addEventListener("scroll", updateScrollControls, { passive: true });
+      updateScrollControls();
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      var revealElements = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealElements.forEach(function (element) { revealObserver.observe(element); });
+      } else {
+        revealElements.forEach(function (element) { element.classList.add("is-visible"); });
+      }
+    }());
+  </script>
+</body>
+</html>
